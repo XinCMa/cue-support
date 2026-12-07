@@ -1,2 +1,2 @@
-# cue-support
-Support and privacy policy for Cue.
+# Humlane support
+Support and privacy policy for Humlane.
